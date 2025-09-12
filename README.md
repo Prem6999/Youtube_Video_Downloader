@@ -6,7 +6,7 @@ Let’s get straight to the point — to fully implement this project, follow th
 ## 1️⃣ Clone the Repository
 
 ```bash
-git clone "https://github.com/Prem6999/Youtube_Video_Downloader".git
+git clone "https://github.com/Prem6999/Youtube_Video_Downloader.git"
 ```
 ```bash
 cd Youtube_Video_Downloader
